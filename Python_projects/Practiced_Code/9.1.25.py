@@ -1,0 +1,11 @@
+a="prabha"
+b="nivetha"
+c="ramya"
+temp=a
+a=b
+b=c
+c=temp
+print("temp:",temp)
+print("a:",a)
+print("b:",b)
+print("c:",c)
